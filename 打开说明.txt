@@ -1,0 +1,12 @@
+﻿梦境小火车 · 四区域微缩景观
+
+【电脑观看】
+解压后双击 index.html，推荐用 Chrome 或 Edge 打开。
+
+【手机观看】
+手机浏览器直接打开本地 HTML 文件不方便。请把 index.html 上传到任意静态网页托管服务，用生成的网址分享给好友；好友点开网址即可观看。
+
+【上传托管】
+把本文件夹（含 index.html）整个拖到 Netlify Drop、Cloudflare Pages 或 GitHub Pages 等静态托管服务，即可得到一个可分享的网址。
+
+操作：拖拽旋转，滚轮或双指缩放。
